@@ -124,7 +124,6 @@ not inspected. Uninstalling removes the decision log from every site.
 
 The notice lists each blocked item with the content that links to it, or the
 reason the inspection could not complete. Expand "Inspection coverage" to see
-
 what was and was not checked. Remove the link and save the source, then try again.
 
 == Screenshots ==
