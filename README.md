@@ -37,7 +37,7 @@ Install from WordPress.org (Plugins › Add New › search "Safe Retire") and ac
 ## Development
 
 ```bash
-git clone https://github.com/<organisation>/safe-retire.git
+git clone https://github.com/WeeTech-Solution-Pvt-Ltd/safe-retire.git
 cd safe-retire
 composer install        # WordPress coding standards (dev only)
 composer run lint       # PHP syntax check
