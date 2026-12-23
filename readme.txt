@@ -1,5 +1,5 @@
 === Safe Retire ===
-Contributors: weetech
+Contributors: weetech, divyaweetech
 Tags: trash, internal links, content management
 Requires at least: 6.3
 Tested up to: 7.2
