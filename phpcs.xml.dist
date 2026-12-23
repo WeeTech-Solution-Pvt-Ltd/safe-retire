@@ -13,7 +13,10 @@
 	<config name="minimum_supported_wp_version" value="6.3"/>
 	<config name="testVersion" value="7.4-"/>
 
-	<rule ref="WordPress"/>
+	<rule ref="WordPress-Extra">
+		<!-- Single-file plugin: the class file keeps the plugin slug as its name. -->
+		<exclude name="WordPress.Files.FileName"/>
+	</rule>
 	<rule ref="PHPCompatibilityWP"/>
 
 	<rule ref="WordPress.WP.I18n">
