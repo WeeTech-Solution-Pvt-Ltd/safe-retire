@@ -83,6 +83,9 @@ Developer API:
   reason, and records the reason when used. No override UI is provided.
 * wp safe-retire check <id> prints a JSON inspection report.
 
+Development happens on GitHub. Report bugs or contribute at
+https://github.com/WeeTech-Solution-Pvt-Ltd/safe-retire
+
 == Installation ==
 
 1. Copy the safe-retire directory to wp-content/plugins/.
