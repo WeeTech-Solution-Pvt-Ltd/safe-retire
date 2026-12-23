@@ -4,6 +4,9 @@ All notable changes to Safe Retire are documented here. Format: [Keep a Changelo
 
 ## [Unreleased]
 
+### Changed
+- Tested up to WordPress 7.2.
+
 ### Fixed
 - `readme.txt`: rejoined the "Why was an item blocked?" FAQ answer, which was split by a stray blank line.
 
